@@ -1,0 +1,1 @@
+The PCB design is made using eagle. There are 2 boards, a board for the rotary encoder and a board for the ESP32 processor.
