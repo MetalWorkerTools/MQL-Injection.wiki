@@ -13,7 +13,11 @@ I normally run at 5Hz and 1 millisecond pulse time.
 |1| 6|
 |2|10|
 |5|15|
-|25|68|
+|25|68|  
+
+## Power supply:
+The injector needs a 12V pulse and can run at max 14V (running car motor battery voltage). The injector draws 1A current when activated. Under typical working conditions, the pulse time is less then 10 ms at a frequency of 5 Hz. Under these conditions the average current drawn will be less than 0.05 A. 
+The PCB is designed for a 24V power supply to activate a 24V air valve. Two step down converter modules generate the 5V supply for micro controller board and the 12V supply for the fuel injector. If the air valve is not needed, the PCB can be powered using using a small 16V adapter.  
 
 ## Estimated injector life time:
 This injector should last in a car running at 120 km/h (3000 RPM) at least 120.000 km, that is 1000 hours. In a 4 stroke petrol engine it runs at 1500 pulses/min, 25 Hz. So at 5 Hz the injector should last 5000 hours.That is more than half a year continues running.
