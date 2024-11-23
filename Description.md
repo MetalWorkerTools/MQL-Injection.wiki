@@ -7,5 +7,5 @@ Typical pulse conditions are 5Hz and 2 millisecond pulse time. That results in a
 
 I used a 12 volt fuel injector from a small European car (citroen C3) that has a 4 cylinder petrol engine. This fuel injector can be bought cheap (10 €) on Chinese web shops.  
 
-Currently the system is used on my lathe and I am very happy with it. I also want to use it on my CNC router to make a mist coolant system. For that the PCB has a relay output to connect an air valve. The mist coolant mode is only bench tested. As soon I have the time, I will adapt my CNC router for mist coolant.
+Currently the system is used on my lathe and I am very happy with it. I also want to use it on my CNC router to make a mist coolant system. For that the PCB has a relay output to connect an air valve. The mist / air coolant mode is only bench tested. As soon I have the time, I will adapt my CNC router for mist / air coolant.
 
