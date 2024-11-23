@@ -22,3 +22,6 @@ The PCB is designed for a 24V power supply to activate a 24V air valve. Two step
 
 ## Estimated injector life time:
 This injector should last in a car running at 120 km/h (3000 RPM) at least 120.000 km, that is 1000 hours. In a 4 stroke petrol engine it runs at 1500 pulses/min, 25 Hz. So at 5 Hz the injector should last 5000 hours.That is more than half a year continues running.
+
+## More information on different fuel injectors:
+[Fuel injector information](https://www.ms4x.net/index.php?title=Fuel_Injector_Deadtimes)
