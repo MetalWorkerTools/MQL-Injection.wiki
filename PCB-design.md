@@ -6,3 +6,5 @@ The connectors on the board are 2.54 mm pitch. The 4 pin power supply and mist/c
 
 There are 2 voltage regulators (5V, 12V) on the board. I used 2 small "step down converter modules" to reduce heat dissipation so the board can be put in a small enclosure.
 
+You could wire wrap the hole design on a breadboard or by using a processor breakout board that has screw terminals.
+
